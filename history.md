@@ -32,10 +32,11 @@
     * body: 본문 스트링
     * link: 링크 스트링(선택)
     * url: 경로 스트링
-
+    * parent: 부모 히스토리 오브젝트 아이디
 
 히스토리 생성을 위해서는 반드시 `current-applicaton`헤더 정보가 존재해야 한다.
 `title`, `body`, `url` 전송은 필수이며 `link`는 선택이다.
+또한 부모-자식 관계가 필요한 경우, `parent` 데이터를 함께 전송한다.
 
 ### 리턴 데이터
 
@@ -50,11 +51,10 @@
         "body": "수영선수 박태환이 금지약물 검사에서 ...",
         "url": "http://news.naver.com?date=...",
         "keyword": {키워드 오브젝트},
-        parent: {부모 히스토리 오브젝트},
-        children: [],
+        "parent": {부모 히스토리 오브젝트},
+        "children": [],
         "registered": "2015-02-03T04:38:52.045Z",
         "__v": 0
     }
 }
 ```
-
