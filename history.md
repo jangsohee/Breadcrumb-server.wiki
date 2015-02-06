@@ -33,6 +33,7 @@
     * link: 링크 스트링(선택)
     * url: 경로 스트링
 
+
 히스토리 생성을 위해서는 반드시 `current-applicaton`헤더 정보가 존재해야 한다.
 `title`, `body`, `url` 전송은 필수이며 `link`는 선택이다.
 
